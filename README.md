@@ -1,3 +1,3 @@
 # Test.20
 
-print("Hello I am Steve")
+print:("Hello I am Steve")
